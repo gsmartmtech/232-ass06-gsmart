@@ -104,7 +104,6 @@ void test_std_delete_only_first(void)
     list.deleteValue(1);
 
     TEST_ASSERT_EQUAL(2, list.length());
-
     std::optional<NodeValue> popResult = list.popFrontValue();
 
     if (popResult.has_value())
