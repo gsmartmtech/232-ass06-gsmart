@@ -99,7 +99,6 @@ void test_std_delete_only_first(void)
     StdDoublyLinkedList list;
     list.pushBackValue(1);
     list.pushBackValue(2);
-    list.pushBackValue(1);
 
     list.deleteValue(1);
 

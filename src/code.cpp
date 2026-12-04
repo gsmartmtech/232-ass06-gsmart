@@ -453,9 +453,9 @@ int StdDoublyLinkedList::printForward() const
 int StdDoublyLinkedList::printBackward() const
 {
     int count = 0;
-    for (auto it = this->data.crbegin(); it != this->data.crend(); ++it)
+    for (auto it = this->data.rbegin(); it != this->data.rend(); ++it)
     {
-        // std::visit([](auto x) { std::cout << x << " "; }, *it);
+        std::visit([](auto x) { std::cout << x << " "; }, *it);
         count ++;
     }
     return count;
